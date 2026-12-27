@@ -1,0 +1,23 @@
+# see `ls-dlp config -h` for details
+
+# options
+savedir = "~/Videos/ls-dlp"
+output = "%(channel)s/%(title)s [%(id)s].%(ext)s"
+interval = 60
+live_from_start = true
+
+# what yt-dlp is run with
+cookies_from_browser = "chrome"
+# cookies = "~/cookies.txt"
+js_runtimes = ["node"]
+# args = ["--embed-thumbnail"]
+
+# channels `ls-dlp watch` watches
+# watch = [
+#   { url = "https://www.youtube.com/@LofiGirl", title = "Lofi Girl" },
+#   ...
+# ]
+watch = [
+    {url = "https://www.youtube.com/@LofiGirl", title = "Lofi Girl"},
+    {url = "https://www.youtube.com/@NASA", title = "NASA"},
+]
