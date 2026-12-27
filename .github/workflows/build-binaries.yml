@@ -30,7 +30,8 @@ jobs:
           - { os: ubuntu-24.04-arm, target: linux-arm64 }
           # macOS (macos-26-intel = Intel, macos-26 = Apple Silicon)
           - { os: macos-26-intel, target: macos-amd64 }
-          - { os: macos-26, target: macos-arm64 }
+          # unstable
+          # - { os: macos-26, target: macos-arm64 }
           # Windows
           - { os: windows-latest, target: windows-amd64 }
           - { os: windows-11-arm, target: windows-arm64 }
